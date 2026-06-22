@@ -52,12 +52,13 @@
 
 .btn-primary {
   background: var(--primary);
-  color: #fff;
-  border: none;
+  color: var(--text);
+  border: 2px solid var(--text);
   border-radius: 999px;
   padding: 0.55rem 1.4rem;
   font-size: 0.95rem;
   font-family: inherit;
+  font-weight: 700;
   cursor: pointer;
   transition: background 0.2s ease;
 }

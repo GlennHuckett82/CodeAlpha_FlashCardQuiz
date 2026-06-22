@@ -1,13 +1,13 @@
 ﻿:root {
-  --primary: #6c63ff;
-  --primary-dark: #5548e0;
-  --bg: #f4f4f8;
-  --card-bg: #ffffff;
-  --text: #2d2d2d;
-  --text-muted: #888;
-  --border: #e0e0e8;
-  --radius: 12px;
-  --shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  --primary: #FFD700;
+  --primary-dark: #e6a800;
+  --bg: #fff5d6;
+  --card-bg: #fffdf0;
+  --text: #1a0500;
+  --text-muted: #a05000;
+  --border: #f5c000;
+  --radius: 8px;
+  --shadow: 3px 3px 0 rgba(180, 20, 0, 0.45), 0 6px 16px rgba(0, 0, 0, 0.12);
 }
 
 *,
@@ -20,6 +20,11 @@
 
 body {
   font-family: 'Segoe UI', system-ui, sans-serif;
-  background: var(--bg);
+  background-color: #cc2200;
+  background-image: url('https://img.freepik.com/premium-vector/comic-background-09_77398-3394.jpg');
+  background-size: cover;
+  background-attachment: fixed;
+  background-position: center;
   color: var(--text);
+  min-height: 100vh;
 }
